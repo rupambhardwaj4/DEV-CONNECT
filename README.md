@@ -1,3 +1,8 @@
+```text
+DEV-CONNECT / repository
+$ cat README.md
+```
+
 # DevConnect
 
 A developer networking and job-matching product that runs in **two modes from the same screens**:
